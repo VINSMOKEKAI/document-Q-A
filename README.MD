@@ -34,4 +34,4 @@ I got fed up with struggling to parse through docs when I hit a coding wall. So,
 
 1. **Clone the Repo**  
    ```bash
-   git clone 
+   git clone https://github.com/VINSMOKEKAI/document-Q-A.git
