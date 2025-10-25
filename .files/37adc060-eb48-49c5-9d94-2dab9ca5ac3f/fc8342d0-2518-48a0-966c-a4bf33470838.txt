@@ -1,0 +1,7 @@
+Artificial Intelligence Overview
+
+Artificial Intelligence (AI) is a field of computer science focused on creating systems that can perform tasks requiring human-like intelligence. AI technologies include machine learning, natural language processing, and computer vision. Machine learning enables systems to learn from data and improve over time. For example, recommendation systems on streaming platforms use machine learning to suggest content based on user preferences.
+
+AI is transforming industries such as healthcare, finance, and transportation. In healthcare, AI assists in diagnosing diseases from medical images. In finance, it powers fraud detection systems. Self-driving cars rely on AI to navigate roads safely.
+
+Challenges in AI include ethical concerns, such as bias in algorithms, and the need for large datasets to train models effectively. Ongoing research aims to make AI systems more transparent and fair.

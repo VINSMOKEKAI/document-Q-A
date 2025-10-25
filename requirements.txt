@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-groq
+faiss-cpu
+pypdf
+unstructured
+beautifulsoup4
+chainlit
+python-dotenv
+gTTS
